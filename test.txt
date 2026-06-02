@@ -1,0 +1,5 @@
+git init // buat nentuin folder ini tuh sebuah Repo buat Github
+git add . // buat nambahin / masukin semua perubahan buat di save secara git
+git commit -m "Test" // buat ngasih pesan buat perbahan dari add tadi dengan nama "Test"
+git remote https://github.com/julfanalipya-droid/Julfan-Alipya/ // buat ngarahin ke link repo githubnya
+git push -u origin main // baut masukin ke githubnya
